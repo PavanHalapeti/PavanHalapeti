@@ -20,24 +20,31 @@
 
 <img src="https://komarev.com/ghpvc/?username=PavanHalapeti&style=flat-square&color=00C2FF&label=PROFILE+VIEWS" />
 
+### 📊 GitHub Statistics
+
+<img src="https://github-readme-stats.vercel.app/api?username=PavanHalapeti&show_icons=true&include_all_commits=true&theme=transparent&hide_border=true&rank_icon=github" width="450" alt="GitHub Stats including Total Commits" />
+
 </div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm **Pavan Halapeti**, an Electronics and Communication Engineering student with a strong interest in software development, cybersecurity, networking, and emerging technologies.
+I'm **Pavan Halapeti**, a second-year Electronics and Communication Engineering student at Dr. Ambedkar Institute of Technology, Bengaluru.
+
+I have a strong interest in software development, cybersecurity, networking, cryptography, and emerging technologies.
 
 I enjoy transforming ideas into practical solutions through programming, experimentation, and continuous learning.
 
 I'm particularly interested in understanding how technology works behind the scenes and building projects that combine creativity, logic, and problem-solving.
 
 - 🎓 Electronics & Communication Engineering Student
-- 💻 Python Developer with an interest in software engineering
+- 💻 Python and Java Developer
 - 🔐 Exploring Cybersecurity and Digital Security
 - 🌐 Interested in Computer Networks and Communication Systems
+- 🔑 Exploring Cryptography and Security Research
 - 🤖 Exploring Artificial Intelligence and Machine Learning
-- 🚀 Open Source Contributor
+- 🚀 Interested in Open Source Contributions
 - 🛠️ Building practical projects and experimenting with new technologies
 - 🌱 Continuously learning, developing, and improving my technical skills
 
@@ -48,7 +55,7 @@ I'm particularly interested in understanding how technology works behind the sce
 ### Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,js" />
+  <img src="https://skillicons.dev/icons?i=python,java,js" />
 </p>
 
 ### Web Development
@@ -74,94 +81,5 @@ I'm particularly interested in understanding how technology works behind the sce
 <p>
   <img src="https://img.shields.io/badge/Cybersecurity-Exploring-red?style=for-the-badge&logo=kalilinux" />
   <img src="https://img.shields.io/badge/Networking-Learning-green?style=for-the-badge&logo=cisco" />
-  <img src="https://img.shields.io/badge/Artificial_Intelligence-Exploring-blue?style=for-the-badge&logo=openai" />
-  <img src="https://img.shields.io/badge/Software_Development-Building-purple?style=for-the-badge" />
-</p>
-
----
-
-## 🚀 Featured Projects
-
-### 🔐 Cybersecurity & Python Development
-
-| Project | Description | Technology |
-|---|---|---|
-| [Password Strength Checker](https://github.com/pavanhalapeti1613-tech/password-strength-checker) | Evaluates password strength and security characteristics. | Python |
-| [Phishing Message Identifier](https://github.com/pavanhalapeti1613-tech/phishing-message-identifier) | Identifies potentially suspicious and phishing messages. | Python |
-| [Message Encryption & Decryption](https://github.com/pavanhalapeti1613-tech/message-encryption-and-decryption) | Demonstrates message encryption and decryption techniques. | Python |
-| [Scam Detector](https://github.com/pavanhalapeti1613-tech/scam_detector_V2.0) | Focuses on identifying potentially fraudulent content. | Python |
-| [Basic Network Sniffer](https://github.com/pavanhalapeti1613-tech/codealpha--Basic-Network-Sniffer-) | A practical project exploring network traffic analysis. | Python |
-| [System Security Analyzer](https://github.com/pavanhalapeti1613-tech/system-security-analyzer) | A web-based system security project. | JavaScript |
-
-### 🌐 Web Development
-
-- [AURIX CLUB](https://github.com/pavanhalapeti1613-tech/aurix-club) – Club website and recruitment portal.
-- [RK Designs](https://rk-design.vercel.app/) – Creative design portfolio and business website.
-- [Circuit rush Quiz website](https://circuit-rush-ieee.vercel.app/) – Online Quiz Website for Circuit Rush College Event.
-
-## 🌍 Open Source Contributions
-
-I believe open-source development is a great way to learn, collaborate, and contribute to the developer community.
-
-My open-source journey includes:
-
-- Contributing to existing open-source projects.
-- Submitting Pull Requests to improve projects.
-- Addressing maintainer feedback and implementing requested changes.
-- Learning collaborative Git and GitHub workflows.
-- Exploring codebases and understanding real-world development practices.
-
-**My goal:** Learn from experienced developers while contributing meaningful improvements to the open-source ecosystem.
-
----
-
-## 📜 Certifications & Learning
-
-- **Introduction to Cybersecurity** – Cisco Networking Academy.
-- Exploring Generative AI and AI-powered development tools.
-- Continuously developing programming, networking, and cybersecurity knowledge.
-
----
-
-## 🎯 Currently Focusing On
-
-- Strengthening Python programming and problem-solving.
-- Learning Django and backend development.
-- Exploring cybersecurity and network security fundamentals.
-- Understanding computer networks and communication systems.
-- Exploring Artificial Intelligence and Machine Learning.
-- Contributing to open-source projects.
-- Developing practical projects and expanding my technical portfolio.
-
----
-## 🐍 Contribution Activity
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake Animation" />
-
-</div>
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with developers, open-source contributors, technology enthusiasts, and people who enjoy building innovative solutions.
-
-If you're working on something interesting or looking for collaboration, feel free to connect!
-
-<div align="center">
-
-<a href="https://github.com/PavanHalapeti">
-  <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
-</a>
-
-<a href="https://linkedin.com/in/pavan-halapeti/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-</a>
-
-<br/><br/>
-
-### "Learn continuously. Build consistently. Innovate fearlessly."
-
-</div>
+  <img src="https://img.shields.io/badge/Cryptography-Exploring-blue?style=for-the-badge&logo=letsencrypt" />
+  <img src="https
