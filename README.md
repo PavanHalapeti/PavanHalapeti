@@ -25,23 +25,14 @@
 ---
 
 ## 📊 GitHub Statistics
-## 📊 GitHub Statistics
 
 <div align="center">
 
-  <img
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PavanHalapeti&theme=github_dark"
-    alt="GitHub Profile Summary"
-    width="95%"
-  />
+<img src="https://YOUR-VERCEL-DOMAIN/api?username=PavanHalapeti&show_icons=true&include_all_commits=true&theme=github_dark&hide_border=true" width="95%" alt="GitHub Statistics including private commits" />
 
-  <br/><br/>
+<br/><br/>
 
-  <img
-    src="https://streak-stats.demolab.com?user=PavanHalapeti&theme=github-dark-blue&hide_border=true"
-    alt="GitHub Contribution Streak"
-    width="70%"
-  />
+<img src="https://streak-stats.demolab.com?user=PavanHalapeti&theme=github-dark-blue&hide_border=true" width="70%" alt="GitHub Contribution Streak" />
 
 </div>
 ---
