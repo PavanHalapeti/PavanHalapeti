@@ -25,17 +25,25 @@
 ---
 
 ## 📊 GitHub Statistics
+## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="./profile/stats.svg" width="450" alt="GitHub Statistics" />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PavanHalapeti&theme=github_dark"
+    alt="GitHub Profile Summary"
+    width="95%"
+  />
 
-<br/><br/>
+  <br/><br/>
 
-<img src="./profile/streak.svg" width="450" alt="GitHub Contribution Streak" />
+  <img
+    src="https://streak-stats.demolab.com?user=PavanHalapeti&theme=github-dark-blue&hide_border=true"
+    alt="GitHub Contribution Streak"
+    width="70%"
+  />
 
 </div>
-
 ---
 
 ## 👨‍💻 About Me
